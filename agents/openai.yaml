@@ -1,0 +1,4 @@
+interface:
+  display_name: "求职签约主体核对"
+  short_description: "对照招聘页、录用通知与劳动合同逐项定位企业名称、签署身份和有待书面确认的关系"
+  default_prompt: "请用 $cn-employment-entity-check 核对招聘页、录用通知和合同中的公司，并列出需要向招聘方确认的问题。"
